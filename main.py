@@ -147,16 +147,16 @@ def ReadOldSourceQuery(data : bytes, offset : int) -> None:
     print(f"Players: {Players}")
     print(f"MaxPlayers: {MaxPlayers}")
 
-    if ServerType == b'D':
+    if ServerType == b'd':
         print("ServerType: Dedicated Server")
-    elif ServerType == b'L':
+    elif ServerType == b'l':
         print("ServerType: Non-Dedicated Server")
-    elif ServerType == b'P':
+    elif ServerType == b'p':
         print("ServerType: Proxy HLTV")
 
-    if Environment == b'L':
+    if Environment == b'l':
         print(f"Environment: Linux")
-    elif Environment == b'W':
+    elif Environment == b'w':
         print(f"Environment: Windows")
 
     if Visibility == 0:
